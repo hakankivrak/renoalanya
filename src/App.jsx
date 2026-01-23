@@ -1,5 +1,5 @@
-// Version: 1.1.1 - Production Force Update
-// Status: Production Ready (Görsel derinlik ve yapılandırma onayı)
+// Version: 1.1.2 - Force Sync Update
+// Status: Production Ready (Görsel ve yapılandırma doğrulaması)
 
 import React, { useState, useEffect } from 'react';
 import { Camera, Compass, Hammer, Phone, Mail, ChevronRight, Menu, X, Instagram, CheckCircle, Building, Globe, Wrench, ClipboardList, Key } from 'lucide-react';
@@ -434,7 +434,7 @@ const App = () => {
       <footer className="bg-white py-12 border-t border-gray-100 text-center">
         <div className="max-w-7xl mx-auto px-6">
           <p className="text-[10px] font-black uppercase tracking-[0.4em] text-gray-300">
-            &copy; {new Date().getFullYear()} Prime Renovate Alanya - Built for Excellence | v1.1.1
+            &copy; {new Date().getFullYear()} Prime Renovate Alanya - Built for Excellence | v1.1.2 FINAL SYNC
           </p>
         </div>
       </footer>
